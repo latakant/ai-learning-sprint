@@ -1,0 +1,87 @@
+# PROGRESS — learned vs. to-learn (living tracker)
+
+> Update this after every session. `[x]` = done & proven with an artifact.
+> `[~]` = partial. `[ ]` = not started. Honesty here is the whole point —
+> a `[x]` you can't demo in an interview is a lie to yourself.
+
+**Legend:** ✅ already have (from existing projects) · 🔨 build this week · 📚 learn this week
+
+---
+
+## M1 · Foundation — mostly ✅, just needs FRAMING
+
+- [ ] ✅ Python (OOP, async, typing) — *have it; state where on resume*
+- [ ] ✅ FastAPI + REST — *agently, exena-api-style backends*
+- [ ] ✅ PostgreSQL — *have it*
+- [ ] ✅ Redis — *agently (Celery broker)*
+- [ ] ✅ Docker + Git — *have it*
+- [ ] 🔨 Resume rewritten in JD language ← **M1 deliverable**
+- [ ] 🔨 Build inventory written (agently / Lore / social-intel / Cortex → JD bullets)
+
+## M2 · LLM App Basics
+
+- [ ] 📚 LLM API calls (OpenAI + Anthropic)
+- [ ] 📚 Streaming responses
+- [ ] 📚 Structured / JSON output (Pydantic)
+- [ ] 📚 Function / tool calling
+- [ ] 📚 Prompt patterns (few-shot, CoT, tool prompting)
+- [ ] 🔨 **Artifact:** streaming chat API
+
+## M3 · Production RAG (flagship — 2 days)
+
+- [ ] 📚 Ingestion + loaders + parsing + cleaning
+- [ ] 📚 Chunking strategies
+- [ ] 📚 Embeddings + similarity
+- [ ] 📚 pgvector indexing
+- [ ] 📚 Semantic + hybrid retrieval
+- [ ] 📚 Re-ranking
+- [ ] 📚 RAG evaluation (Ragas / hit-rate)
+- [ ] 🔨 **Artifact:** RAG service with a measured retrieval score
+
+## M4 · Agents
+
+- [ ] ~ Tool calling — *touched in agently*
+- [ ] ~ Memory + planning — *touched in agently*
+- [ ] 📚 LangGraph: StateGraph, nodes, edges, checkpoints
+- [ ] 📚 Human-in-the-loop
+- [ ] 🔨 **Artifact:** agently hardened into a showcase multi-agent repo
+
+## M5 · Reliability / Responsible AI (differentiator)
+
+- [ ] 📚 Output validation (Pydantic guards)
+- [ ] 📚 Guardrails + prompt-injection defense
+- [ ] ~ Evals + records — *Lore already does outcome/variance logging*
+- [ ] 📚 Tracing (Langfuse) + Promptfoo eval suite
+- [ ] 🔨 **Artifact:** eval + tracing pipeline on M3/M4
+
+## M6 · Serve & Deploy
+
+- [ ] ✅ FastAPI packaging + Docker
+- [ ] 📚 One cloud (Azure OpenAI / Bedrock — per JD)
+- [ ] 📚 Logging / monitoring
+- [ ] 🔨 **Artifact:** one project live at a public URL
+
+## M7 · System Design + Interview
+
+- [ ] 📚 RAG system design (scaling, fault tolerance, cost)
+- [ ] 📚 Agent / multi-agent platform design
+- [ ] 🔨 **Artifact:** JD-bullet → evidence map
+- [ ] 🔨 **Artifact:** one architecture diagram per project
+
+---
+
+## Blocking inputs still needed
+
+- [ ] **Actual JD** pasted (locks cloud + framework choices)
+- [ ] **Current resume** pasted or path given
+- [ ] **Build inventory** — 5 min per project
+
+## Portfolio scoreboard (the real output)
+
+| Artifact | Repo | Deployed? | JD bullet it proves |
+|----------|------|-----------|---------------------|
+| Streaming chat API | — | — | LLM app dev |
+| RAG service + eval | — | — | RAG / knowledge systems |
+| Multi-agent (agently) | — | — | Agent engineering |
+| Eval + tracing pipeline | — | — | Responsible AI / evals |
+| Deployed service | — | — | Production / MLOps |

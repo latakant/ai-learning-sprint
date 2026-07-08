@@ -1,0 +1,19 @@
+# env & secrets
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# uv
+.uv/
+
+# data / models
+data/
+*.sqlite
+*.db
+models/
+
+# tooling
+.pytest_cache/
+.ruff_cache/
+node_modules/
