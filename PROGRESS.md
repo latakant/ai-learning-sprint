@@ -10,13 +10,14 @@
 
 ## M1 · Foundation — mostly ✅, just needs FRAMING
 
-- [ ] ✅ Python (OOP, async, typing) — *have it; state where on resume*
-- [ ] ✅ FastAPI + REST — *agently, exena-api-style backends*
-- [ ] ✅ PostgreSQL — *have it*
-- [ ] ✅ Redis — *agently (Celery broker)*
-- [ ] ✅ Docker + Git — *have it*
-- [ ] 🔨 Resume rewritten in JD language ← **M1 deliverable**
-- [ ] 🔨 Build inventory written (agently / Lore / social-intel / Cortex → JD bullets)
+- [x] ✅ Python (OOP, async, typing) — *confirmed: agently, social-intel*
+- [x] ✅ FastAPI + REST — *agently (auth/agents/requests routers, JWT)*
+- [x] ✅ PostgreSQL — *agently (SQLModel + Alembic)*
+- [x] ✅ Redis — *agently (Celery broker)*
+- [x] ✅ Docker + Git — *have it*
+- [x] 🔨 Build inventory written → `modules/m1-foundation/INVENTORY.md` (evidence-based)
+- [x] 🔨 Resume skeleton drafted → `modules/m1-foundation/RESUME_SKELETON.md`
+- [ ] 🔨 Resume REWRITTEN in JD language ← **blocked on JD + current resume**
 
 ## M2 · LLM App Basics
 
