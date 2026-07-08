@@ -19,6 +19,16 @@
 - [x] 🔨 Resume skeleton drafted → `modules/m1-foundation/RESUME_SKELETON.md`
 - [ ] 🔨 Resume REWRITTEN in JD language ← **blocked on JD + current resume**
 
+## M1.5 · Foundations Audit (KNOW — interview ammo)
+
+Cheatsheet written → `modules/m1.5-foundations/FOUNDATIONS.md`. Check each when
+you can answer the interview Q in <60s AND point to your code:
+
+- [ ] Python: async vs threads vs processes · GIL · Pydantic v1↔v2 · mutable defaults
+- [ ] Backend: FastAPI DI · JWT vs sessions · middleware · Celery vs BackgroundTasks
+- [ ] Streaming: SSE vs WebSocket *(finish hands-on in M2)*
+- [ ] DB: Postgres vs Redis · migrations · vector vs relational *(finish in M3)*
+
 ## M2 · LLM App Basics
 
 - [ ] 📚 LLM API calls (OpenAI + Anthropic)
